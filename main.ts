@@ -23,7 +23,7 @@ const caps: DossierCaps = {
 };
 
 try {
-  const dossier = buildDossier(join(out, 'game'), join(out, 'screenshots'), caps);
+  const dossier = buildDossier(out, caps);
   writeFileSync(join(out, 'dossier.json'), dossier);
   console.log('dossier.json written (' + dossier.length + ' bytes)');
 } catch (err) {
